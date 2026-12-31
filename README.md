@@ -55,6 +55,5 @@ My path has taken me from Greece to the UK, the US, and now the UAE. Outside of 
 ### Connect
 
 - Consultancy: [argusightai.com](https://www.argusightai.com/)
-- Personal website: [teo-pap.com](https://www.teo-pap.com)
 - LinkedIn: [linkedin.com/in/theodoros-papaiakovou](https://www.linkedin.com/in/theodoros-papaiakovou/)
 - Email: [th.papaiakovou@gmail.com](mailto:th.papaiakovou@gmail.com)
